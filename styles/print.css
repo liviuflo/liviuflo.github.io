@@ -1,0 +1,36 @@
+html, body {
+    background: #fff;
+    color: #111;
+    color-scheme: light;
+}
+
+#page-tools {
+    display: none;
+}
+
+#main {
+    width: 100%;
+    margin: 0;
+    padding-top: 0;
+}
+
+a {
+    color: #111;
+}
+
+cv-header {
+    margin-top: 0;
+    margin-bottom: 2em;
+}
+
+cv-section {
+    border-bottom-color: #ccc;
+}
+
+cv-section:last-of-type {
+    border-bottom: none;
+}
+
+year, note {
+    color: #444;
+}

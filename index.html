@@ -1,17 +1,31 @@
 <html>
 
 <head>
+  <meta charset="utf-8">
+  <title>Liviu Florescu - CV</title>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-  <link rel="stylesheet" href="style-reset.css">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="style-mobile.css" media="screen and (max-device-width: 900px)">
-  <link rel="stylesheet" href="style-print.css" media="print" />
+  <script src="lib/jspdf.umd.min.js"></script>
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/mobile.css" media="screen and (max-width: 900px)">
+  <link rel="stylesheet" href="styles/print.css" media="print" />
   <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <script> $(function () { $("#main").load("cv.html"); }); </script>
 </head>
 
 <body>
+  <div id="page-tools">
+    <button id="download-pdf" type="button" disabled>Download PDF</button>
+    <!-- <img id="logo" src="lib/lf-logo-1024x1024-neutral-transparent.png" alt=""> -->
+  </div>
   <div id="main"></div>
+  <script src="cv-pdf.js"></script>
+  <script>
+    $(function () {
+      $("#main").load("cv.html", function () {
+        $("#download-pdf").prop("disabled", false);
+      });
+    });
+  </script>
 </body>
 
 </html>

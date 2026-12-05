@@ -1,0 +1,20 @@
+#page-tools {
+    top: 16px;
+    right: 16px;
+    gap: 12px;
+}
+
+#logo {
+    width: 64px;
+    height: 64px;
+}
+
+#main {
+    width: auto;
+    margin: 0 20px 20px;
+    padding-top: 96px;
+}
+
+cv-header {
+    margin-top: 0;
+}
